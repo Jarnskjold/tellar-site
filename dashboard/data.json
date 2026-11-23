@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-11-22 03:35",
+  "oppdatert": "2026-11-23 03:37",
   "plan_progress": {
     "ferdig": 5,
     "totalt": 8,
@@ -11,10 +11,10 @@
   "omsetning_nok": 0,
   "mrr_nok": 0.0,
   "leads": {
-    "totalt": 1215,
+    "totalt": 1223,
     "per_kommune": {
-      "Stavanger": 302,
-      "Fredrikstad": 223,
+      "Stavanger": 307,
+      "Fredrikstad": 226,
       "Bergen": 150,
       "Arendal": 115,
       "Oslo": 108,
@@ -25,31 +25,31 @@
       "Malvik": 39,
       "Froland": 27
     },
-    "siste_kjoring": "2026-11-22",
-    "relevante_siste_7_dager": 140,
+    "siste_kjoring": "2026-11-23",
+    "relevante_siste_7_dager": 151,
     "scorefordeling": {
-      "0–19": 370,
-      "20–39": 382,
-      "40–59": 295,
-      "60–79": 141,
-      "80–100": 27
+      "0–19": 378,
+      "20–39": 380,
+      "40–59": 297,
+      "60–79": 140,
+      "80–100": 28
     },
     "fasefordeling": {
-      "Igangsettingstillatelse": 482,
-      "Ukjent fase": 276,
-      "Søknad sendt": 221,
-      "Rammetillatelse": 149,
+      "Igangsettingstillatelse": 484,
+      "Ukjent fase": 279,
+      "Søknad sendt": 223,
+      "Rammetillatelse": 150,
       "Tillatelse gitt": 49,
       "Forhåndskonferanse": 19,
       "Ferdigattest": 19
     },
     "typefordeling": {
       "Nybygg": 351,
-      "Garasje/carport": 255,
-      "Tilbygg": 233,
+      "Garasje/carport": 257,
+      "Tilbygg": 236,
+      "Annet": 116,
       "Bolig": 115,
-      "Annet": 114,
-      "Påbygg": 86,
+      "Påbygg": 87,
       "Annet takarbeid": 28,
       "Takterrasse": 12,
       "Takform/kvist/takløft": 11,
@@ -148,23 +148,22 @@
         "dato": "2026-11-16"
       },
       {
-        "kommune": "Sandnes",
-        "type": "Nybygg",
-        "fase": "Rammetillatelse",
-        "score": 86,
-        "dato": "2026-11-15"
+        "kommune": "Stavanger",
+        "type": "Påbygg",
+        "fase": "Søknad sendt",
+        "score": 85,
+        "dato": "2026-11-03"
       },
       {
         "kommune": "Stavanger",
         "type": "Påbygg",
         "fase": "Søknad sendt",
         "score": 85,
-        "dato": "2026-11-03"
+        "dato": "2026-10-26"
       }
     ],
     "per_dag": {
       "labels": [
-        "10-24",
         "10-25",
         "10-26",
         "10-27",
@@ -193,10 +192,10 @@
         "11-19",
         "11-20",
         "11-21",
-        "11-22"
+        "11-22",
+        "11-23"
       ],
       "values": [
-        0,
         1,
         24,
         30,
@@ -206,7 +205,7 @@
         1,
         0,
         24,
-        31,
+        30,
         19,
         18,
         19,
@@ -215,15 +214,16 @@
         33,
         27,
         20,
+        18,
         19,
-        20,
         0,
         1,
         49,
         51,
+        25,
         14,
-        13,
         12,
+        0,
         0,
         0
       ]
@@ -241,19 +241,19 @@
       ],
       "values": [
         150,
-        149,
+        148,
         161,
         127,
         108,
-        111,
-        120,
-        139
+        110,
+        118,
+        151
       ]
     },
     "scoring": "v3",
     "bygging_starter_na": {
-      "antall": 482,
-      "siste_14_dager": 82,
+      "antall": 484,
+      "siste_14_dager": 84,
       "liste": [
         {
           "kommune": "Stavanger",
