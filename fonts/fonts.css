@@ -1,7 +1,7 @@
 /* Self-hosted OFL fonts. No third-party requests.
    Plus Jakarta Sans Bold: The Plus Jakarta Sans Project Authors, SIL OFL 1.1 (OFL-PlusJakartaSans.txt)
    Source: https://github.com/tokotype/PlusJakartaSans
-   Source Sans 3 Regular/Medium/Semibold 3.052R: Adobe, SIL OFL 1.1 (OFL-SourceSans3.txt)
+   Source Sans 3 Regular/Medium/Semibold/Bold 3.052R: Adobe, SIL OFL 1.1 (OFL-SourceSans3.txt)
    Source: https://github.com/adobe-fonts/source-sans
 */
 @font-face{
@@ -31,4 +31,11 @@
   font-weight:600;
   font-display:swap;
   src:url("SourceSans3-Semibold.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Source Sans 3";
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url("SourceSans3-Bold.woff2") format("woff2");
 }

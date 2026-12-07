@@ -12,7 +12,7 @@
   --surface:#FFFFFF;
   --surface-alt:#E7F2EE;
   --hero-top:#DCEEE9;
-  --border:#C9DDD6;
+  --border:#5E7A73;
   --mangler:#9B2F16;
   --shadow:0 18px 40px rgba(15,50,45,.08);
   --font-display:"Plus Jakarta Sans","Source Sans 3",system-ui,sans-serif;
@@ -39,11 +39,19 @@ nav a:hover{color:var(--primary)}
 .btn.small{padding:8px 14px;font-size:.92rem}
 .btn.ghost{background:transparent;color:var(--primary);border:2px solid var(--primary);margin-left:10px}
 .btn.ghost:hover{background:var(--surface-alt);color:var(--primary-hover);border-color:var(--primary-hover)}
-.hero{position:relative;color:var(--ink);padding:88px 0 80px;overflow:hidden;
+
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 4px var(--primary)}
+.btn.ghost:focus-visible{outline:2px solid var(--primary);outline-offset:3px;box-shadow:none}
+
+.hero{position:relative;color:var(--ink);padding:88px 0 80px;overflow:visible;
   background:
     radial-gradient(ellipse 70% 80% at 85% 0%, var(--hero-top), transparent 58%),
     linear-gradient(180deg, var(--hero-top) 0%, var(--bg) 68%, var(--bg) 100%)}
 .hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;position:relative;z-index:1}
+h1,h2,h3,h4,.lead,.eyebrow,.prose{overflow-wrap:anywhere;hyphens:auto}
+.hero-grid > *,.two > *,.wrap{min-width:0}
+
 h1{font-family:var(--font-display);font-weight:700;letter-spacing:-0.03em;line-height:1.2}
 .hero h1{font-size:clamp(2.15rem,4.6vw,3.35rem);line-height:1.12;margin:.2em 0 .35em;max-width:13em}
 .lead{font-size:1.18rem;max-width:38em;color:var(--ink);opacity:1}
@@ -54,7 +62,7 @@ h1{font-family:var(--font-display);font-weight:700;letter-spacing:-0.03em;line-h
 .section{padding:80px 24px}
 h2{font-family:var(--font-display);font-size:clamp(1.65rem,2.4vw,2.15rem);margin:.2em 0 .4em;letter-spacing:-0.02em;font-weight:700;line-height:1.2}
 h3,h4{font-family:var(--font-display);font-weight:700}
-.hero-visual{position:relative;min-height:480px}
+.hero-visual{position:relative;min-height:480px;overflow:hidden}
 .hero-art{width:118%;max-width:none;height:auto;display:block;margin-left:-8%}
 .lead-card{background:var(--surface);color:var(--ink);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);border:1px solid var(--border)}
 .hero-visual .lead-card{position:absolute;right:0;top:72px;width:min(100%,328px);z-index:2}

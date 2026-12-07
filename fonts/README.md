@@ -5,7 +5,7 @@ Opphav: The Plus Jakarta Sans Project Authors
 Lisens: SIL Open Font License 1.1, se OFL-PlusJakartaSans.txt
 Kilde: https://github.com/tokotype/PlusJakartaSans
 
-Source Sans 3 Regular (400), Medium (500) og Semibold (600), versjon 3.052R
+Source Sans 3 Regular (400), Medium (500), Semibold (600) og Bold (700), versjon 3.052R
 Opphav: Adobe. Source er et varemerke tilhørende Adobe.
 Lisens: SIL Open Font License 1.1, se OFL-SourceSans3.txt
 Kilde: https://github.com/adobe-fonts/source-sans
