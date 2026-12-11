@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-11 03:31",
+  "oppdatert": "2026-12-11 14:01",
   "plan_progress": {
     "ferdig": 5,
     "totalt": 8,
@@ -11,41 +11,41 @@
   "omsetning_nok": 0,
   "mrr_nok": 0.0,
   "leads": {
-    "totalt": 2006,
+    "totalt": 2019,
     "per_kommune": {
       "Stavanger": 443,
-      "Fredrikstad": 324,
+      "Fredrikstad": 326,
       "Arendal": 213,
-      "Bergen": 203,
-      "Grimstad": 174,
-      "Oslo": 153,
+      "Bergen": 207,
+      "Grimstad": 175,
+      "Oslo": 158,
       "Bodø": 143,
       "Froland": 108,
       "Malvik": 93,
       "Trondheim": 84,
-      "Sandnes": 68
+      "Sandnes": 69
     },
     "siste_kjoring": "2026-12-11",
-    "relevante_siste_7_dager": 95,
+    "relevante_siste_7_dager": 112,
     "scorefordeling": {
       "0–19": 700,
-      "20–39": 574,
-      "40–59": 430,
-      "60–79": 250,
-      "80–100": 52
+      "20–39": 575,
+      "40–59": 433,
+      "60–79": 256,
+      "80–100": 55
     },
     "fasefordeling": {
-      "Igangsettingstillatelse": 776,
+      "Igangsettingstillatelse": 787,
       "Ukjent fase": 478,
       "Søknad sendt": 346,
-      "Rammetillatelse": 251,
+      "Rammetillatelse": 253,
       "Tillatelse gitt": 101,
       "Forhåndskonferanse": 37,
       "Ferdigattest": 17
     },
     "typefordeling": {
-      "Nybygg": 494,
-      "Garasje/carport": 365,
+      "Nybygg": 504,
+      "Garasje/carport": 368,
       "Tilbygg": 347,
       "Annet": 251,
       "Bolig": 175,
@@ -127,6 +127,13 @@
         "dato": "2026-11-19"
       },
       {
+        "kommune": "Sandnes",
+        "type": "Nybygg",
+        "fase": "Rammetillatelse",
+        "score": 86,
+        "dato": "2026-12-09"
+      },
+      {
         "kommune": "Stavanger",
         "type": "Nybygg",
         "fase": "Rammetillatelse",
@@ -138,28 +145,21 @@
         "type": "Nybygg",
         "fase": "Rammetillatelse",
         "score": 86,
-        "dato": "2026-12-07"
+        "dato": "2026-12-08"
       },
       {
-        "kommune": "Sandnes",
+        "kommune": "Bergen",
         "type": "Nybygg",
         "fase": "Rammetillatelse",
         "score": 86,
-        "dato": "2026-12-04"
+        "dato": "2026-12-08"
       },
       {
-        "kommune": "Fredrikstad",
-        "type": "Påbygg",
-        "fase": "Søknad sendt",
-        "score": 86,
-        "dato": "2026-11-30"
-      },
-      {
-        "kommune": "Stavanger",
-        "type": "Påbygg",
+        "kommune": "Bergen",
+        "type": "Nybygg",
         "fase": "Rammetillatelse",
         "score": 86,
-        "dato": "2026-11-04"
+        "dato": "2026-12-07"
       }
     ],
     "per_dag": {
@@ -223,7 +223,7 @@
         0,
         29,
         24,
-        2,
+        19,
         0,
         0
       ]
@@ -241,20 +241,55 @@
       ],
       "values": [
         119,
-        100,
+        99,
         91,
         95,
         167,
         148,
         209,
-        55
+        72
       ]
     },
     "scoring": "v3",
     "bygging_starter_na": {
-      "antall": 776,
-      "siste_14_dager": 115,
+      "antall": 787,
+      "siste_14_dager": 127,
       "liste": [
+        {
+          "kommune": "Grimstad",
+          "type": "Nybygg",
+          "fase": "Igangsettingstillatelse",
+          "score": 65,
+          "dato": "2026-12-09"
+        },
+        {
+          "kommune": "Fredrikstad",
+          "type": "Nybygg",
+          "fase": "Igangsettingstillatelse",
+          "score": 65,
+          "dato": "2026-12-09"
+        },
+        {
+          "kommune": "Oslo",
+          "type": "Nybygg",
+          "fase": "Igangsettingstillatelse",
+          "score": 65,
+          "dato": "2026-12-09"
+        },
+        {
+          "kommune": "Oslo",
+          "type": "Nybygg",
+          "fase": "Igangsettingstillatelse",
+          "score": 65,
+          "dato": "2026-12-09"
+        },
+        {
+          "kommune": "Oslo",
+          "type": "Nybygg",
+          "fase": "Igangsettingstillatelse",
+          "score": 65,
+          "dato": "2026-12-09"
+        },
         {
           "kommune": "Sandnes",
           "type": "Nybygg",
@@ -323,41 +358,6 @@
           "type": "Nybygg",
           "fase": "Igangsettingstillatelse",
           "score": 65,
-          "dato": "2026-12-04"
-        },
-        {
-          "kommune": "Oslo",
-          "type": "Nybygg",
-          "fase": "Igangsettingstillatelse",
-          "score": 65,
-          "dato": "2026-12-04"
-        },
-        {
-          "kommune": "Bergen",
-          "type": "Nybygg",
-          "fase": "Igangsettingstillatelse",
-          "score": 65,
-          "dato": "2026-12-04"
-        },
-        {
-          "kommune": "Sandnes",
-          "type": "Nybygg",
-          "fase": "Igangsettingstillatelse",
-          "score": 65,
-          "dato": "2026-12-04"
-        },
-        {
-          "kommune": "Stavanger",
-          "type": "Tak – omlegging/nytt tak",
-          "fase": "Igangsettingstillatelse",
-          "score": 65,
-          "dato": "2026-11-19"
-        },
-        {
-          "kommune": "Stavanger",
-          "type": "Påbygg",
-          "fase": "Igangsettingstillatelse",
-          "score": 63,
           "dato": "2026-12-04"
         }
       ]
