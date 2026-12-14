@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-13 03:37",
+  "oppdatert": "2026-12-14 03:38",
   "plan_progress": {
     "ferdig": 5,
     "totalt": 8,
@@ -11,10 +11,10 @@
   "omsetning_nok": 0,
   "mrr_nok": 0.0,
   "leads": {
-    "totalt": 2051,
+    "totalt": 2054,
     "per_kommune": {
-      "Stavanger": 444,
-      "Fredrikstad": 327,
+      "Stavanger": 445,
+      "Fredrikstad": 329,
       "Arendal": 218,
       "Bergen": 216,
       "Grimstad": 178,
@@ -25,28 +25,28 @@
       "Trondheim": 86,
       "Sandnes": 72
     },
-    "siste_kjoring": "2026-12-13",
-    "relevante_siste_7_dager": 109,
+    "siste_kjoring": "2026-12-14",
+    "relevante_siste_7_dager": 117,
     "scorefordeling": {
       "0–19": 706,
-      "20–39": 582,
-      "40–59": 447,
-      "60–79": 269,
+      "20–39": 586,
+      "40–59": 444,
+      "60–79": 271,
       "80–100": 47
     },
     "fasefordeling": {
       "Igangsettingstillatelse": 809,
       "Ukjent fase": 480,
-      "Søknad sendt": 346,
-      "Rammetillatelse": 261,
+      "Søknad sendt": 348,
+      "Rammetillatelse": 262,
       "Tillatelse gitt": 101,
       "Forhåndskonferanse": 37,
       "Ferdigattest": 17
     },
     "typefordeling": {
-      "Nybygg": 527,
-      "Garasje/carport": 373,
-      "Tilbygg": 348,
+      "Nybygg": 529,
+      "Garasje/carport": 372,
+      "Tilbygg": 350,
       "Annet": 253,
       "Bolig": 175,
       "Påbygg": 152,
@@ -164,7 +164,6 @@
     ],
     "per_dag": {
       "labels": [
-        "11-14",
         "11-15",
         "11-16",
         "11-17",
@@ -193,15 +192,15 @@
         "12-10",
         "12-11",
         "12-12",
-        "12-13"
+        "12-13",
+        "12-14"
       ],
       "values": [
-        0,
         1,
         44,
         43,
         25,
-        28,
+        27,
         26,
         0,
         0,
@@ -212,7 +211,7 @@
         25,
         1,
         0,
-        47,
+        46,
         41,
         35,
         43,
@@ -221,9 +220,10 @@
         0,
         29,
         30,
-        18,
+        26,
         22,
         10,
+        0,
         0,
         0
       ]
@@ -240,14 +240,14 @@
         "2026-W50"
       ],
       "values": [
-        119,
+        118,
         98,
-        91,
+        90,
         95,
-        166,
+        165,
         148,
-        206,
-        109
+        205,
+        117
       ]
     },
     "scoring": "v3",
